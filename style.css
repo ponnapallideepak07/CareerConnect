@@ -1,0 +1,80 @@
+
+* {
+    margin: 0;
+        padding: 0;
+            box-sizing: border-box;
+            }
+
+            body {
+                font-family: Arial, sans-serif;
+                    background: #f4f7fb;
+                        color: #222;
+                        }
+
+                        header {
+                            background: #123c69;
+                                color: white;
+                                    padding: 20px;
+                                        text-align: center;
+                                        }
+
+                                        header h1 {
+                                            margin-bottom: 15px;
+                                            }
+
+                                            nav a {
+                                                color: white;
+                                                    text-decoration: none;
+                                                        margin: 8px;
+                                                            display: inline-block;
+                                                            }
+
+                                                            .hero {
+                                                                text-align: center;
+                                                                    padding: 60px 20px;
+                                                                        background: #dcecff;
+                                                                        }
+
+                                                                        .hero h2 {
+                                                                            font-size: 28px;
+                                                                                margin-bottom: 15px;
+                                                                                }
+
+                                                                                .hero p {
+                                                                                    margin-bottom: 20px;
+                                                                                    }
+
+                                                                                    button {
+                                                                                        background: #123c69;
+                                                                                            color: white;
+                                                                                                border: none;
+                                                                                                    padding: 12px 24px;
+                                                                                                        border-radius: 6px;
+                                                                                                        }
+
+                                                                                                        .features {
+                                                                                                            padding: 30px 20px;
+                                                                                                                text-align: center;
+                                                                                                                }
+
+                                                                                                                .feature-card {
+                                                                                                                    background: white;
+                                                                                                                        padding: 25px;
+                                                                                                                            margin: 15px auto;
+                                                                                                                                max-width: 350px;
+                                                                                                                                    border-radius: 10px;
+                                                                                                                                        box-shadow: 0 2px 8px #00000015;
+                                                                                                                                        }
+
+                                                                                                                                        .feature-card h3 {
+                                                                                                                                            color: #123c69;
+                                                                                                                                                margin-bottom: 10px;
+                                                                                                                                                }
+
+                                                                                                                                                footer {
+                                                                                                                                                    background: #123c69;
+                                                                                                                                                        color: white;
+                                                                                                                                                            text-align: center;
+                                                                                                                                                                padding: 20px;
+                                                                                                                                                                }
+                                                                                                                                                                
