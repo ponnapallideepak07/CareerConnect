@@ -1,80 +1,395 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-    <title>CareerConnect</title>
+    <title>CareerConnect | Find Your Future</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>CareerConnect</h1>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <h1 class="logo">Career<span>Connect</span></h1>
 
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">Jobs</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
+        <button id="menuBtn" class="menu-btn">
+            ☰
+        </button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <button id="loginBtn">Login</button>
         </nav>
     </header>
 
-    <section class="hero">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-        <h2>Find Your Dream Job</h2>
-
-        <p>
-            Build your future with CareerConnect.
+        <p class="tagline">
+            YOUR CAREER, YOUR FUTURE
         </p>
 
-        <input
-            type="text"
-            id="searchInput"
-            placeholder="Search jobs..."
-        >
+        <h2>
+            Find Your <span>Dream Job</span>
+            Today
+        </h2>
 
-        <button onclick="searchJobs()">
-            Search
-        </button>
+        <p class="hero-text">
+            Discover opportunities and build
+            the career you deserve.
+        </p>
 
-    </section>
+        <div class="search-box">
 
-    <section class="jobs">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Job title or skill..."
+            >
 
-        <h2>Latest Jobs</h2>
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="development">Development</option>
+                <option value="design">Design</option>
+                <option value="marketing">Marketing</option>
+            </select>
 
-        <div class="job-card">
-            <h3>Web Developer</h3>
-            <p>Company: Google</p>
-            <p>Location: Remote</p>
-            <button>Apply Now</button>
-        </div>
+            <button id="searchBtn">
+                Search Jobs
+            </button>
 
-        <div class="job-card">
-            <h3>JavaScript Developer</h3>
-            <p>Company: Microsoft</p>
-            <p>Location: India</p>
-            <button>Apply Now</button>
-        </div>
-
-        <div class="job-card">
-            <h3>Frontend Developer</h3>
-            <p>Company: Amazon</p>
-            <p>Location: Remote</p>
-            <button>Apply Now</button>
         </div>
 
     </section>
 
+    <!-- STATS -->
+    <section class="stats">
+
+        <div>
+            <h2>500+</h2>
+            <p>Jobs Available</p>
+        </div>
+
+        <div>
+            <h2>200+</h2>
+            <p>Companies</p>
+        </div>
+
+        <div>
+            <h2>1000+</h2>
+            <p>Job Seekers</p>
+        </div>
+
+    </section>
+
+    <!-- JOB SECTION -->
+    <section class="jobs-section" id="jobs">
+
+        <p class="tagline">CAREER OPPORTUNITIES</p>
+
+        <h2>Latest <span>Jobs</span></h2>
+
+        <p class="section-text">
+            Explore opportunities that match your skills.
+        </p>
+
+        <div class="job-grid" id="jobGrid">
+
+            <article class="job-card"
+                data-category="development"
+                data-search="frontend developer html css javascript">
+
+                <p class="job-type">Full Time</p>
+
+                <h3>Frontend Developer</h3>
+
+                <p>Tech Solutions</p>
+
+                <p>Remote | India</p>
+
+                <h4>₹4 - 6 LPA</h4>
+
+                <button class="apply-btn"
+                    data-job="Frontend Developer">
+                    Apply Now
+                </button>
+
+                <button class="save-btn">
+                    ♡ Save Job
+                </button>
+
+            </article>
+
+            <article class="job-card"
+                data-category="development"
+                data-search="javascript developer programming">
+
+                <p class="job-type">Full Time</p>
+
+                <h3>JavaScript Developer</h3>
+
+                <p>Digital Works</p>
+
+                <p>Hyderabad | India</p>
+
+                <h4>₹5 - 8 LPA</h4>
+
+                <button class="apply-btn"
+                    data-job="JavaScript Developer">
+                    Apply Now
+                </button>
+
+                <button class="save-btn">
+                    ♡ Save Job
+                </button>
+
+            </article>
+
+            <article class="job-card"
+                data-category="design"
+                data-search="ui ux designer figma design">
+
+                <p class="job-type">Part Time</p>
+
+                <h3>UI/UX Designer</h3>
+
+                <p>Creative Studio</p>
+
+                <p>Remote | India</p>
+
+                <h4>₹3 - 5 LPA</h4>
+
+                <button class="apply-btn"
+                    data-job="UI/UX Designer">
+                    Apply Now
+                </button>
+
+                <button class="save-btn">
+                    ♡ Save Job
+                </button>
+
+            </article>
+
+            <article class="job-card"
+                data-category="marketing"
+                data-search="digital marketing seo">
+
+                <p class="job-type">Full Time</p>
+
+                <h3>Digital Marketer</h3>
+
+                <p>Growth Company</p>
+
+                <p>Vijayawada | India</p>
+
+                <h4>₹3 - 4 LPA</h4>
+
+                <button class="apply-btn"
+                    data-job="Digital Marketer">
+                    Apply Now
+                </button>
+
+                <button class="save-btn">
+                    ♡ Save Job
+                </button>
+
+            </article>
+
+        </div>
+
+        <p id="noResults">
+            No jobs found. Try another search.
+        </p>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <p class="tagline">WHO WE ARE</p>
+
+        <h2>About <span>CareerConnect</span></h2>
+
+        <p>
+            CareerConnect helps job seekers discover
+            career opportunities and connect with
+            companies. Our mission is to make job
+            searching simple and accessible.
+        </p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Get In <span>Touch</span></h2>
+
+        <p>
+            Start building your future with CareerConnect.
+        </p>
+
+        <a href="mailto:careers@example.com">
+            Contact Us
+        </a>
+
+    </section>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal" id="loginModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn"
+                id="closeLogin">×</button>
+
+            <h2>Welcome <span>Back</span></h2>
+
+            <form id="loginForm">
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Email address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Password"
+                    required
+                >
+
+                <button type="submit">
+                    Login
+                </button>
+
+            </form>
+
+            <p>
+                New user?
+                <button id="showRegister">
+                    Register
+                </button>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- REGISTER MODAL -->
+    <div class="modal" id="registerModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn"
+                id="closeRegister">×</button>
+
+            <h2>Create <span>Account</span></h2>
+
+            <form id="registerForm">
+
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Full name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Email address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Create password"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- APPLICATION MODAL -->
+    <div class="modal" id="applyModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn"
+                id="closeApply">×</button>
+
+            <h2>Apply for <span>Job</span></h2>
+
+            <form id="applyForm">
+
+                <input
+                    type="text"
+                    id="applicantName"
+                    placeholder="Your name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="applicantEmail"
+                    placeholder="Your email"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="jobTitle"
+                    placeholder="Job title"
+                    readonly
+                >
+
+                <textarea
+                    id="applicantMessage"
+                    placeholder="Why should we hire you?"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit Application
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 CareerConnect</p>
+        <h2>Career<span>Connect</span></h2>
+
+        <p>
+            © 2026 CareerConnect.
+            All Rights Reserved.
+        </p>
     </footer>
 
     <script src="script.js"></script>
 
 </body>
-</html>                                                                                                                                                                                                                                                                                                                                                              
+</html>
