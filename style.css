@@ -1,80 +1,135 @@
-
 * {
     margin: 0;
-        padding: 0;
-            box-sizing: border-box;
-            }
+    padding: 0;
+    box-sizing: border-box;
+}
 
-            body {
-                font-family: Arial, sans-serif;
-                    background: #f4f7fb;
-                        color: #222;
-                        }
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
 
-                        header {
-                            background: #123c69;
-                                color: white;
-                                    padding: 20px;
-                                        text-align: center;
-                                        }
+header {
+    background-color: #000000;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-                                        header h1 {
-                                            margin-bottom: 15px;
-                                            }
+header h1 {
+    color: gold;
+}
 
-                                            nav a {
-                                                color: white;
-                                                    text-decoration: none;
-                                                        margin: 8px;
-                                                            display: inline-block;
-                                                            }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
 
-                                                            .hero {
-                                                                text-align: center;
-                                                                    padding: 60px 20px;
-                                                                        background: #dcecff;
-                                                                        }
+nav a:hover {
+    color: gold;
+}
 
-                                                                        .hero h2 {
-                                                                            font-size: 28px;
-                                                                                margin-bottom: 15px;
-                                                                                }
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
 
-                                                                                .hero p {
-                                                                                    margin-bottom: 20px;
-                                                                                    }
+.hero h2 {
+    color: gold;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
 
-                                                                                    button {
-                                                                                        background: #123c69;
-                                                                                            color: white;
-                                                                                                border: none;
-                                                                                                    padding: 12px 24px;
-                                                                                                        border-radius: 6px;
-                                                                                                        }
+.hero p {
+    margin-bottom: 25px;
+}
 
-                                                                                                        .features {
-                                                                                                            padding: 30px 20px;
-                                                                                                                text-align: center;
-                                                                                                                }
+input {
+    padding: 12px;
+    width: 220px;
+    border: none;
+    border-radius: 5px;
+}
 
-                                                                                                                .feature-card {
-                                                                                                                    background: white;
-                                                                                                                        padding: 25px;
-                                                                                                                            margin: 15px auto;
-                                                                                                                                max-width: 350px;
-                                                                                                                                    border-radius: 10px;
-                                                                                                                                        box-shadow: 0 2px 8px #00000015;
-                                                                                                                                        }
+button {
+    background-color: gold;
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
 
-                                                                                                                                        .feature-card h3 {
-                                                                                                                                            color: #123c69;
-                                                                                                                                                margin-bottom: 10px;
-                                                                                                                                                }
+button:hover {
+    background-color: orange;
+}
 
-                                                                                                                                                footer {
-                                                                                                                                                    background: #123c69;
-                                                                                                                                                        color: white;
-                                                                                                                                                            text-align: center;
-                                                                                                                                                                padding: 20px;
-                                                                                                                                                                }
-                                                                                                                                                                
+.jobs {
+    padding: 30px;
+    text-align: center;
+}
+
+.jobs h2 {
+    color: gold;
+    margin-bottom: 25px;
+}
+
+.job-card {
+    background-color: #222222;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 400px;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+.job-card h3 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+.job-card p {
+    margin: 10px;
+}
+
+.job-card button {
+    margin-top: 10px;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: gold;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .hero button {
+        width: 100%;
+    }
+
+}                       
