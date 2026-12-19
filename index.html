@@ -1,56 +1,80 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>CareerConnect</title>
-                <link rel="stylesheet" href="style.css">
-                </head>
-                <body>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-                    <header>
-                            <h1>CareerConnect</h1>
-                                    <nav>
-                                                <a href="#">Home</a>
-                                                            <a href="#">Jobs</a>
-                                                                        <a href="#">Internships</a>
-                                                                                    <a href="#">About</a>
-                                                                                            </nav>
-                                                                                                </header>
+    <title>CareerConnect</title>
 
-                                                                                                    <main>
-                                                                                                            <section class="hero">
-                                                                                                                        <h2>Build Your Future With Us</h2>
-                                                                                                                                    <p>Find Jobs, Internships and Build Your Career.</p>
-                                                                                                                                                <button>Explore Jobs</button>
-                                                                                                                                                        </section>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-                                                                                                                                                                <section class="features">
-                                                                                                                                                                            <h2>What We Offer</h2>
+<body>
 
-                                                                                                                                                                                        <div class="feature-card">
-                                                                                                                                                                                                        <h3>Find Jobs</h3>
-                                                                                                                                                                                                                        <p>Discover career opportunities.</p>
-                                                                                                                                                                                                                                    </div>
+    <header>
+        <h1>CareerConnect</h1>
 
-                                                                                                                                                                                                                                                <div class="feature-card">
-                                                                                                                                                                                                                                                                <h3>Internships</h3>
-                                                                                                                                                                                                                                                                                <p>Gain real-world experience.</p>
-                                                                                                                                                                                                                                                                                            </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Jobs</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
 
-                                                                                                                                                                                                                                                                                                        <div class="feature-card">
-                                                                                                                                                                                                                                                                                                                        <h3>Build Resume</h3>
-                                                                                                                                                                                                                                                                                                                                        <p>Create your professional resume.</p>
-                                                                                                                                                                                                                                                                                                                                                    </div>
-                                                                                                                                                                                                                                                                                                                                                            </section>
-                                                                                                                                                                                                                                                                                                                                                                </main>
+    <section class="hero">
 
-                                                                                                                                                                                                                                                                                                                                                                    <footer>
-                                                                                                                                                                                                                                                                                                                                                                            <p>© 2026 CareerConnect. All Rights Reserved.</p>
-                                                                                                                                                                                                                                                                                                                                                                                </footer>
+        <h2>Find Your Dream Job</h2>
 
-                                                                                                                                                                                                                                                                                                                                                                                    <script src="script.js"></script>
-                                                                                                                                                                                                                                                                                                                                                                                    </body>
-                                                                                                                                                                                                                                                                                                                                                                                    </html>
-                                                                                                                                                                                                                                                                                                                                                                                    
+        <p>
+            Build your future with CareerConnect.
+        </p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search jobs..."
+        >
+
+        <button onclick="searchJobs()">
+            Search
+        </button>
+
+    </section>
+
+    <section class="jobs">
+
+        <h2>Latest Jobs</h2>
+
+        <div class="job-card">
+            <h3>Web Developer</h3>
+            <p>Company: Google</p>
+            <p>Location: Remote</p>
+            <button>Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>JavaScript Developer</h3>
+            <p>Company: Microsoft</p>
+            <p>Location: India</p>
+            <button>Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>Frontend Developer</h3>
+            <p>Company: Amazon</p>
+            <p>Location: Remote</p>
+            <button>Apply Now</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 CareerConnect</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                                              
