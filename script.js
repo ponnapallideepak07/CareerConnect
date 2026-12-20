@@ -312,5 +312,41 @@ saveButtons.forEach(function(button) {
     });
 
 });
+// DISPLAY SAVED JOBS IN DASHBOARD
 
+let savedJobsGrid = document.getElementById("savedJobsGrid");
+let emptySavedJobs = document.getElementById("emptySavedJobs");
+
+function displaySavedJobs() {
+
+    savedJobsGrid.innerHTML = "";
+
+    if (savedJobs.length === 0) {
+        emptySavedJobs.style.display = "block";
+        return;
+    }
+
+    emptySavedJobs.style.display = "none";
+
+    savedJobs.forEach(function(jobName) {
+
+        let jobCard = document.createElement("div");
+
+        jobCard.className = "job-card";
+
+        let heading = document.createElement("h3");
+        heading.innerText = jobName;
+
+        let text = document.createElement("p");
+        text.innerText = "Saved Job";
+
+        jobCard.appendChild(heading);
+        jobCard.appendChild(text);
+
+        savedJobsGrid.appendChild(jobCard);
+
+    });
+}
+
+displaySavedJobs();
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
